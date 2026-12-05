@@ -1,4 +1,4 @@
-{% set version = "2.0.1" %}
+{% set version = "2.1.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/estimatr_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/estimatr/estimatr_{{ version }}.tar.gz
-  sha256: fcd5584066480fd472c33fc6048df9d0b7fa24c42d55283111085ab5fe7ac72e
+  sha256: 3827c1f0729e31af91c1fc1846cedd88139e742fdaa1e17f7445171a55457d2b
 
 build:
   number: 0
